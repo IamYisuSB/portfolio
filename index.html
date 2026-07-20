@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <script src="js/theme.js?v=28"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>Jesús Guerrero Sances — Diseñador Web Freelance</title>
+  <meta name="description" content="Portfolio de Jesús Guerrero, diseñador web freelance especializado en WordPress, Elementor y automatización con Inteligencia Artificial." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b0f14'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='50' font-weight='bold' fill='%231fd88f' text-anchor='middle'%3EJG%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=28" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header id="site-header" class="site-header">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="logo">Jesús Guerrero <span>Sances</span></a>
+
+      <div class="nav-backdrop" id="nav-backdrop"></div>
+      <nav class="nav" id="nav-menu">
+        <a href="#inicio" data-i18n="nav.home">Inicio</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#proyectos-personales" data-i18n="nav.personal">Proyectos personales</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button id="lang-toggle" class="lang-toggle" type="button" data-i18n-aria="lang.toggle" aria-label="Cambiar idioma">
+          <span class="lang-toggle__flag">
+            <img id="lang-flag" src="" alt="" width="24" height="24" />
+            <span id="lang-flag-fallback" class="lang-toggle__fallback"></span>
+          </span>
+        </button>
+        <button id="theme-toggle" class="theme-switch" type="button" role="switch" aria-checked="true" data-i18n-aria="theme.toggle" aria-label="Cambiar tema">
+          <span class="theme-switch__track">
+            <span class="theme-switch__thumb">
+              <svg class="theme-switch__icon theme-switch__icon--sun" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="4.6" fill="#fbbf24"/>
+                <g stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round">
+                  <path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.55 1.55M18.25 18.25l1.55 1.55M2 12h2.2M19.8 12H22M4.2 19.8l1.55-1.55M18.25 5.75l1.55-1.55"/>
+                </g>
+              </svg>
+              <svg class="theme-switch__icon theme-switch__icon--moon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.8 14.9A8.6 8.6 0 1 1 9.1 3.2a7 7 0 0 0 11.7 11.7z" fill="#a5b4fc"/>
+                <circle cx="16.3" cy="7.2" r="0.9" fill="#e0e7ff"/>
+              </svg>
+            </span>
+          </span>
+        </button>
+        <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria="menu.toggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow reveal" data-i18n="hero.greeting">Hola, soy</p>
+          <h1 class="reveal">Jesús Guerrero Sances</h1>
+          <p class="hero__role reveal" data-i18n="hero.role">Diseñador Web Freelance</p>
+          <p class="hero__tagline reveal" data-i18n="hero.tagline">
+            Con más de 4 años de experiencia, construyo webs con WordPress y Elementor, y las potencio con automatización e Inteligencia Artificial: chatbots, agentes autónomos y flujos no-code.
+          </p>
+          <div class="hero__cta reveal">
+            <a href="#proyectos" class="btn btn--primary" data-i18n="hero.cta.projects">Ver proyectos</a>
+            <a href="#contacto" class="btn btn--outline" data-i18n="hero.cta.contact">Contactar</a>
+            <a href="assets/cv/CV-Jesus-Guerrero.pdf" class="btn btn--outline" download data-i18n="hero.cta.cv">Descargar CV</a>
+          </div>
+        </div>
+        <div class="hero__photo reveal">
+          <div class="hero__photo-ring">
+            <img src="assets/img/profile.jpg" onerror="this.onerror=null;this.src='assets/img/profile-placeholder.svg'" alt="Jesús Guerrero" />
+          </div>
+        </div>
+      </div>
+      <a href="#sobre-mi" class="scroll-hint" data-i18n="hero.scroll">Descubre más</a>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <p class="eyebrow reveal" data-i18n="about.tag">Sobre mí</p>
+        <h2 class="section-title reveal" data-i18n="about.title">Un poco sobre lo que hago</h2>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p data-i18n="about.p1">Soy desarrollador web freelance especializado en WordPress y Elementor. Diseño y construyo webs optimizadas, adaptadas a cada cliente, combinando maquetación no-code con buenas prácticas de desarrollo.</p>
+            <p data-i18n="about.p2">Mi otro foco es la Inteligencia Artificial aplicada: integro herramientas como ChatGPT, Claude y GitHub Copilot en mis flujos de trabajo, y desarrollo chatbots y agentes autónomos usando OpenRouter, DeepSeek e InsForge como backend.</p>
+          </div>
+
+          <div class="about__facts reveal">
+            <div class="fact">
+              <span class="fact__label" data-i18n="about.fact.experience">Experiencia</span>
+              <span class="fact__value" data-i18n="about.fact.experienceValue">+4 años en desarrollo web</span>
+            </div>
+            <div class="fact">
+              <span class="fact__label" data-i18n="about.fact.location">Ubicación</span>
+              <span class="fact__value" data-i18n="about.fact.locationValue">Granada (España)</span>
+            </div>
+            <div class="fact">
+              <span class="fact__label" data-i18n="about.fact.availability">Disponibilidad</span>
+              <span class="fact__value" data-i18n="about.fact.availabilityValue">Contrato o freelance (remoto)</span>
+            </div>
+            <div class="fact">
+              <span class="fact__label" data-i18n="about.fact.languages">Idiomas</span>
+              <span class="fact__value fact__value--stacked">
+                <span data-i18n="about.fact.lang.native">Español (nativo)</span>
+                <span data-i18n="about.fact.lang.second">Inglés (básico)</span>
+              </span>
+            </div>
+            <div class="fact">
+              <span class="fact__label" data-i18n="about.fact.study">Formación actual</span>
+              <span class="fact__value" data-i18n="about.fact.studyValue">FP Sistemas Microinformáticos y Redes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__columns">
+          <div id="experiencia" class="about__column">
+            <h3 class="about__column-title" data-i18n="experience.title">Experiencia</h3>
+            <div id="experience-list" class="timeline"></div>
+          </div>
+          <div id="formacion" class="about__column">
+            <h3 class="about__column-title" data-i18n="education.title">Formación</h3>
+            <div id="education-list" class="timeline"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="section section--alt">
+      <div class="container">
+        <p class="eyebrow reveal" data-i18n="skills.tag">Habilidades</p>
+        <h2 class="section-title reveal" data-i18n="skills.title">Con qué trabajo</h2>
+        <p class="section-subtitle reveal" data-i18n="skills.subtitle">Tecnologías y herramientas que uso en mi día a día.</p>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <p class="eyebrow reveal" data-i18n="projects.tag">Proyectos</p>
+        <h2 class="section-title reveal" data-i18n="projects.title">Trabajos realizados</h2>
+        <p class="section-subtitle reveal" data-i18n="projects.subtitle">Una selección de proyectos en los que he trabajado. Se irá ampliando con el tiempo.</p>
+        <div id="projects-grid" class="projects-grid"></div>
+        <div class="projects-more reveal">
+          <button id="projects-load-more" class="btn btn--outline" type="button" data-i18n="projects.loadMore">Ver más proyectos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS PERSONALES -->
+    <section id="proyectos-personales" class="section section--alt">
+      <div class="container">
+        <p class="eyebrow reveal" data-i18n="personal.tag">Proyectos personales</p>
+        <h2 class="section-title reveal" data-i18n="personal.title">Cosas que hago por mi cuenta</h2>
+        <p class="section-subtitle reveal" data-i18n="personal.subtitle">Demos y proyectos propios, al margen del trabajo para clientes.</p>
+        <div id="personal-projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <p class="eyebrow reveal" data-i18n="contact.tag">Contacto</p>
+        <h2 class="section-title reveal" data-i18n="contact.title">Abierto a nuevas oportunidades</h2>
+        <p class="section-subtitle reveal" data-i18n="contact.subtitle">Busco incorporarme a un equipo de forma estable, y también acepto proyectos freelance. Escríbeme por el canal que prefieras.</p>
+
+        <div class="contact-grid">
+          <a class="contact-card reveal" href="mailto:jesusgs@ik.me">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18v12H3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <div>
+              <span class="contact-card__label" data-i18n="contact.email">Email</span>
+              <span class="contact-card__value">jesusgs@ik.me</span>
+            </div>
+          </a>
+
+          <a class="contact-card reveal" href="https://wa.me/34611190830" target="_blank" rel="noopener noreferrer">
+            <img class="contact-card__icon" src="https://cdn.simpleicons.org/whatsapp/25D366" alt="" width="26" height="26" onerror="this.onerror=null;this.outerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;><path d=&quot;M20 12a8 8 0 1 1-14.6-4.6L4 20l4.7-1.3A8 8 0 0 1 20 12z&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.5&quot; stroke-linejoin=&quot;round&quot;/></svg>';" />
+            <div>
+              <span class="contact-card__label" data-i18n="contact.whatsapp">WhatsApp</span>
+              <span class="contact-card__value">+34 611 190 830</span>
+            </div>
+          </a>
+
+          <a class="contact-card reveal" href="tel:+34611190830">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-2.2 2.3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <div>
+              <span class="contact-card__label" data-i18n="contact.phone">Teléfono</span>
+              <span class="contact-card__value">+34 611 190 830</span>
+            </div>
+          </a>
+
+          <a class="contact-card reveal" href="https://linkedin.com/in/jesusdavid03" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 10.5v6M7.5 7.8v.01M12 16.5v-3.7c0-1.2.9-2.1 2-2.1s2 .9 2 2.1v3.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <div>
+              <span class="contact-card__label" data-i18n="contact.linkedin">LinkedIn</span>
+              <span class="contact-card__value">/in/jesusdavid03</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="contact-cta reveal">
+          <a href="mailto:jesusgs@ik.me" class="btn btn--primary" data-i18n="contact.cta">Enviar un email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a href="#inicio" class="logo">Jesús Guerrero <span>Sances</span></a>
+      <p>&copy; <span id="year"></span> Jesús Guerrero Sances. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+      <div class="site-footer__socials">
+        <a href="https://linkedin.com/in/jesusdavid03" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 10.5v6M7.5 7.8v.01M12 16.5v-3.7c0-1.2.9-2.1 2-2.1s2 .9 2 2.1v3.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a href="mailto:jesusgs@ik.me" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18v12H3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" data-i18n-aria="footer.backToTop" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="project-modal" class="project-modal">
+    <div class="project-modal__backdrop" data-modal-close></div>
+    <div class="project-modal__panel" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+      <button class="project-modal__close" type="button" data-modal-close aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <div class="project-modal__scroll">
+        <div class="project-modal__cover">
+          <img id="project-modal-cover" src="" alt="" />
+        </div>
+
+        <div class="project-modal__body">
+          <h3 id="project-modal-title"></h3>
+          <div id="project-modal-ai-badge"></div>
+          <div id="project-modal-tags" class="project-modal__tags"></div>
+
+          <div id="project-modal-overview-wrap" class="project-modal__section">
+            <div class="project-modal__section">
+              <h4 class="project-modal__section-title" data-i18n="projects.whatIsIt">Qué es</h4>
+              <p id="project-modal-whatisit"></p>
+            </div>
+            <div class="project-modal__section">
+              <h4 class="project-modal__section-title" data-i18n="projects.problem">Qué problema resuelve</h4>
+              <p id="project-modal-problem"></p>
+            </div>
+          </div>
+
+          <p id="project-modal-description"></p>
+
+          <div id="project-modal-features-wrap" class="project-modal__section">
+            <h4 class="project-modal__section-title" data-i18n="projects.features">Funcionalidades</h4>
+            <ul id="project-modal-features" class="project-modal__features"></ul>
+          </div>
+
+          <div id="project-modal-techstack-wrap" class="project-modal__section">
+            <h4 class="project-modal__section-title" data-i18n="projects.techStack">Tecnología</h4>
+            <div id="project-modal-techstack" class="project-modal__techstack"></div>
+          </div>
+
+          <div id="project-modal-palette" class="project-modal__palette"></div>
+
+          <div id="project-modal-gallery-desktop-wrap" class="project-modal__section">
+            <h4 id="project-modal-gallery-desktop-title" class="project-modal__section-title" data-i18n="projects.galleryDesktop">Escritorio</h4>
+            <div id="project-modal-gallery-desktop" class="project-modal__gallery-grid"></div>
+          </div>
+
+          <div id="project-modal-gallery-mobile-wrap" class="project-modal__section">
+            <h4 class="project-modal__section-title" data-i18n="projects.galleryMobile">Móvil</h4>
+            <div id="project-modal-gallery-mobile" class="project-modal__gallery-grid project-modal__gallery-grid--mobile"></div>
+          </div>
+
+          <div id="project-modal-links" class="project-modal__links"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="image-viewer" class="image-viewer">
+    <button class="image-viewer__close" type="button" data-viewer-close aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="image-viewer__nav image-viewer__nav--prev" type="button" data-viewer-prev aria-label="Anterior">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure>
+      <img id="image-viewer-img" src="" alt="" />
+      <figcaption id="image-viewer-counter"></figcaption>
+    </figure>
+    <button class="image-viewer__nav image-viewer__nav--next" type="button" data-viewer-next aria-label="Siguiente">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <script src="js/data.js?v=28"></script>
+  <script src="js/i18n.js?v=28"></script>
+  <script src="js/main.js?v=28"></script>
+  <script src="js/contentful.js?v=28"></script>
+</body>
+</html>
