@@ -1,7 +1,7 @@
 /* ==========================================================================
    Reset & base
    ========================================================================== */
-*, *::before, *::after { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html { scroll-behavior: smooth; overflow-x: hidden; }
 body { overflow-x: hidden; }
 body, h1, h2, h3, h4, p, ul, figure { margin: 0; }
