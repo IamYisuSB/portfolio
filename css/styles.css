@@ -2,7 +2,8 @@
    Reset & base
    ========================================================================== */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
+body { overflow-x: hidden; }
 body, h1, h2, h3, h4, p, ul, figure { margin: 0; }
 ul { padding: 0; list-style: none; }
 img { max-width: 100%; display: block; }
@@ -135,6 +136,9 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 700; line-height
   font-weight: 700;
   font-size: 1.15rem;
   white-space: nowrap;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .logo span { color: var(--accent); }
 
@@ -1005,6 +1009,8 @@ body.no-scroll { overflow: hidden; }
   .about__facts { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
   .hero__photo-ring { width: 58vw; }
+  .site-header .logo span { display: none; }
+  .site-header .logo { font-size: 1.05rem; }
 }
 
 .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
